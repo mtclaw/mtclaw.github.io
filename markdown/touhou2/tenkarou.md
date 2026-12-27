@@ -1,9 +1,3 @@
-<!--
- * @Author: mtclaw kagamicannery@outlook.com
- * @Date: 2026-10-18 01:33:15
- * @LastEditors: mtclaw kagamicannery@outlook.com
- * @LastEditTime: 2026-10-18 02:24:10
--->
 # 東方天華楼 ～ Frantically Forbidden Fruit
 
 ## 简介

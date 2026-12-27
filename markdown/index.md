@@ -1,10 +1,3 @@
-<!--
- * @Author: mtclaw kagamicannery@outlook.com
- * @Date: 2026-08-22 16:50:01
- * @LastEditors: mtclaw kagamicannery@outlook.com
- * @LastEditTime: 2026-08-23 02:40:17
--->
-
 # 首页
 
 ## 关于本站

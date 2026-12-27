@@ -1,10 +1,3 @@
-<!--
- * @Author: mtclaw kagamicannery@outlook.com
- * @Date: 2026-09-01 00:10:45
- * @LastEditors: mtclaw kagamicannery@outlook.com
- * @LastEditTime: 2026-10-18 02:13:11
--->
-
 # stg打法收集(目录)
 
 ## 前言
@@ -30,3 +23,5 @@
 ### 梦幻弹幕游戏
 
 - [兴荣城夜记 ~ kerai's capital night](./kerai/mh01.md)
+- [天空羽日记 ~ with eternal rain](./kerai/mh02.md)
+- [夏柯来的光明簿](./kerai/mh025.md)

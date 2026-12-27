@@ -1,0 +1,187 @@
+
+
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+
+  <!-- 防闪烁：必须在 <link rel="stylesheet"> 之前 -->
+  <script>
+    var saved = localStorage.getItem('theme');
+    if (saved) document.documentElement.dataset.theme = saved;
+  </script>
+   <!-- 按主题刷新页面 -->
+  <script>
+    if (!document.documentElement.dataset.theme) {
+      document.documentElement.dataset.theme =
+        matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    }
+    else {
+      if(document.documentElement.dataset.theme == 'dark') {
+        const expandbtn = document.getElementById('toggle-theme-btn');
+        expandbtn.textContent = '☀';
+      }
+    }
+  </script>
+
+  <link rel="shortcut icon" href="/asset/favicon.ico" type="image/x-icon">
+  <link rel="stylesheet" href="/css/style.css">
+  <script src="/css/style.js" defer></script>
+  <title>夏柯来的光明簿</title>
+</head>
+<body>
+
+  <header>
+    <div class="headertext">
+    <h1>Good Shape
+    </h1>
+    <p>形状好好.</p>
+    </div>
+  </header>
+
+  <nav>
+    <table class="inlinetable">
+      <tr>
+          <td><a href="/index.html"><b>首页</b></a></td>
+          <td><a href="javascript:void(0)"><b>占位符</b></a></td>
+          <td><a href="javascript:void(0)"><b>占位符</b></a></td>
+          <td><a href="javascript:void(0)"><b>占位符</b></a></td>
+          <td><a href="/stgcheatsheet.html"><b>stg打法收集</b></a></td>
+          <td><a href="/contributors/mtc/acheievement.html"><b>三爪师傅的进度表</b></a></td>
+      </tr>
+    </table>
+  </nav>
+  
+  <div id="sidebar">
+    <div class="board" id="category">
+      <div class="catewrapper">
+        <button id="collapse-sidebar-btn" onclick="toggleSidebar()">折叠侧边栏>></button>
+      <ul>
+      <li><a href="#夏柯来的光明簿"
+      id="toc-夏柯来的光明簿">夏柯来的光明簿</a>
+      <ul>
+      <li><a href="#简介" id="toc-简介">简介</a></li>
+      <li><a href="#游戏系统" id="toc-游戏系统">游戏系统</a></li>
+      <li><a href="#机体特性" id="toc-机体特性">机体特性</a></li>
+      <li><a href="#参考资料" id="toc-参考资料">参考资料</a>
+      <ul>
+      <li><a href="#远郊冒险簿" id="toc-远郊冒险簿">远郊冒险簿</a></li>
+      <li><a href="#室内徘徊簿" id="toc-室内徘徊簿">室内徘徊簿</a></li>
+      </ul></li>
+      </ul></li>
+      </ul>
+      </div>
+    </div>
+  </div>
+  
+  <div class="content">
+    <div id="maintext">
+      <h1 id="夏柯来的光明簿">夏柯来的光明簿</h1>
+      <h2 id="简介">简介</h2>
+      <p>见<a
+      href="https://www.bulletforge.org/u/rain_traveler/p/mh25-xia-ke-lai-de-guang-ming-bo">BulletForge上的游戏发布页面</a>.</p>
+      <h2 id="游戏系统">游戏系统</h2>
+      <p>没啥需要说明的特殊系统. 闯关就完事儿了!</p>
+      <h2 id="机体特性">机体特性</h2>
+      <p>游戏分为两个部分, 远郊冒险簿和室内徘徊簿.
+      每一部分都只有一个机体, 但是关卡完全不一样.</p>
+      <p>你要是卡关了, 可以去看<a
+      href="https://space.bilibili.com/18858572/lists/2669229">作者的游戏发布视频</a>,
+      以及B站上已经有了全关卡nn录像, 我很懒, 我就不写太多了. (复读)</p>
+      <h2 id="参考资料">参考资料</h2>
+      <h3 id="远郊冒险簿">远郊冒险簿</h3>
+      <ul>
+      <li>
+      <details>
+      <summary>
+      2AMatch1 (vs 夕娜)
+      </summary>
+      <p>
+      你想在一非搞内避的话, 这个家伙会在偶数波塞一坨火弹给你, surprise!
+      (笑)
+      </p>
+      </details>
+      </li>
+      <li>
+      <details>
+      <summary>
+      2AMatch2 (vs 瑜天)
+      </summary>
+      <p>
+      川上雨, 我个人是觉得中避也行, 最后一层直接一绕就过去了,
+      这样不用同时处理两种弹. 不过代价就是小玉的缝变小了.
+      这个不太实用倒是, 下避这卡强度很低.
+      </p>
+      <p>
+      二非,
+      <a href="https://www.bilibili.com/video/BV1vi421Q7M5">生成有点说法(坐标04:07:10)</a>,
+      方向实际上是自机相关的. 有趣.
+      </p>
+      <p>
+      二符, 我个人是觉得从上往下慢慢蹭挺好的,
+      不知道为啥大家初见都是一上一下地引. 这个也不重要,
+      这卡不乱走就不会死.
+      </p>
+      <p>
+      终符, 倒是有一件很巧的事, 白色中玉在半透明的时候没得判定,
+      所以你可以搞个上避整活片. 不过对混关并没有帮助,
+      因为下避这卡强度比上避低.
+      你也不想混关的时候除了上面下来的弹幕还要看左右横着飞的吧.
+      </p>
+      <p>
+      总结一下, 虽然他就是个很简单的关卡, 但是思维发散起来,
+      可以多玩很多东西. 很有趣.
+      </p>
+      </details>
+      </li>
+      <li>
+      <details>
+      <summary>
+      3AMatch2 (vs 程暻宇)
+      </summary>
+      <p>
+      程序员的弹幕挺有趣的, 他这个关卡可以搞很多小巧思,
+      也可以就在下边儿硬打, 哪种打法的体验都有意思.
+      </p>
+      <p>
+      一符, 这个可以内避, 每轮躲两圈白中玉就行, 对混关…不知道有没有用,
+      我感觉要通关3AMatch2的话, 应该会有下避收这个的能力的.
+      </p>
+      <p>
+      二非, 靠近boss躲的话不用处理那么多蓝色雨点,
+      但是要记住密集起来的时候去侧避. 我感觉不会降多少难度,
+      但总归算是尝试过的另一条思路.
+      </p>
+      <p>
+      三非, 这个也可以内避, 操作详细描述一下:
+      白蓝青那一圈生成的时候站他没拿屏幕的那个手上,
+      发两次弹之后就应该慢慢朝外走了, 一直不动的话会被他本人体术.
+      后边两圈品红的不用管, 只要你离他本人足够近, 就打不着你,
+      你有足够时间再次对准他的手. 后半程宁愿慢一点也不要撞boss,
+      我感觉他的移动会拖到品红弹出现才停止. 不过我有点怀疑逃课的实用性,
+      有这个操作精度的玩家需要逃课吗? …算了, 总归是条路子.
+      </p>
+      <p>
+      <a href="https://www.bilibili.com/video/BV1CykezbEZv">这是一个示例录像</a>
+      </p>
+      </details>
+      </li>
+      </ul>
+      <h3 id="室内徘徊簿">室内徘徊簿</h3>
+      <p>(暂无)</p>
+    </div>
+  </div>
+
+  <div id="float-button-group">
+    <button class="float-btn hidden" id="expand-sidebar-btn" onclick="toggleSidebar()" title="展开侧边栏"><b><<</b></button>
+    <button class="float-btn" id="return-to-top-btn" onclick="returnToTop()" title="回到开头"><b>↑</b></button>
+    <button class="float-btn" id="toggle-theme-btn" onclick="toggleLightDark()" title="切换配色方案"><b>☀</b></button>
+  </div>
+
+  <footer>
+    <p>powered by pandoc.</p>
+  </footer>
+</body>
+</html>

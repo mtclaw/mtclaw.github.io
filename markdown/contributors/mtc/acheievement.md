@@ -1,10 +1,3 @@
-<!--
- * @Author: mtclaw kagamicannery@outlook.com
- * @Date: 2026-08-22 16:50:01
- * @LastEditors: mtclaw kagamicannery@outlook.com
- * @LastEditTime: 2026-11-01 18:16:37
--->
-
 # 三爪师傅的进度记录
 
 ## 豪华待办事项列表 (取前n项) (n <= 10)
@@ -14,11 +7,11 @@
 * TWINS混关
 * Taisei
 * 魔宝城
-* 红魔乡(新典)梦A Extra混关
 * 炸鸡extra 牌示bossrush
 * 想法: 虎二非有没有类似于狂气的利用相似性的预判打法?
     * 首先, 学会狂气...
 * 完美[莲华景] <- 学不会! 嗯...
+* 再 弦 灰 阳 响
 
 ## 使用的样式
 
@@ -575,11 +568,11 @@
         </td>
     </tr>
     <tr>
-        <td colspan="2"><span class="waitlist">Extra</span></td>
+        <td colspan="2">Extra Phantom</td>
         <td>
             <table class="inlinetable">
                 <tr>
-                    <td><span class="waitlist">梦A</span></td>
+                    <td>梦A</td>
                     <td><span class="waitlist">梦B</span></td>
                     <td><span class="waitlist">魔A</span></td>
                     <td><span class="waitlist">魔B</span></td>
@@ -1671,8 +1664,8 @@
         <td>
             <table class="inlinetable">
                 <tr>
-                    <td><span class="waitlist">陈粉</span></td>
-                    <td><span class="waitlist">夏宁</span></td>
+                    <td>陈粉</td>
+                    <td>夏宁</td>
                     <td>岚步</td>
                 </tr>
             </table>

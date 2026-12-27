@@ -1,9 +1,4 @@
-<!--
- * @Author: mtclaw kagamicannery@outlook.com
- * @Date: 2026-08-22 16:05:21
- * @LastEditors: mtclaw kagamicannery@outlook.com
- * @LastEditTime: 2026-08-22 17:16:45
--->
+
 
 # 关于三爪师傅
 
